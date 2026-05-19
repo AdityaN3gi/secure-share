@@ -1,0 +1,4 @@
+2026-05-02T20:54:53 | aditya | aditya@localhost:~/receiver_test_machine/ | secret_report.txt | sha256:dc5c9a2d974d1b4e3027a00e62154b8249ae4339db89265cbcf3aa94fcc4f969 | FAILED (scp transfer error)
+2026-05-02T20:57:54 | aditya | aditya@localhost:~/receiver_test_machine/ | secret_report.txt | sha256:dc5c9a2d974d1b4e3027a00e62154b8249ae4339db89265cbcf3aa94fcc4f969 | SUCCESS
+2026-05-03T00:42:12 | aditya | aditya@localhost:~/receiver_test_machine/ | secret_report.txt | sha256:dc5c9a2d974d1b4e3027a00e62154b8249ae4339db89265cbcf3aa94fcc4f969 | failed (scp transfer error)
+2026-05-03T00:43:58 | aditya | aditya@localhost:~/receiver_test_machine/ | secret_report.txt | sha256:dc5c9a2d974d1b4e3027a00e62154b8249ae4339db89265cbcf3aa94fcc4f969 | sucess
